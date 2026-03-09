@@ -359,13 +359,13 @@
             
             const netEl = document.getElementById('net-usage');
             const netContainerEl = document.getElementById('net-value-container');
-            netEl.textContent = Math.abs(netUsage).toLocaleString(undefined, {maximumFractionDigits: 1});
-            
             if (netUsage > 0) {
-                netContainerEl.style.color = '#f87171'; // Red-ish
+                netContainerEl.style.color = '#fca5a5'; // Red-ish
+                netEl.textContent = '+' + Math.abs(netUsage).toLocaleString(undefined, {maximumFractionDigits: 1}) + ' (Importing)';
                 netEl.title = "Net record: More consumption than production";
             } else {
-                netContainerEl.style.color = '#34d399'; // Green-ish
+                netContainerEl.style.color = '#6ee7b7'; // Green-ish
+                netEl.textContent = '-' + Math.abs(netUsage).toLocaleString(undefined, {maximumFractionDigits: 1}) + ' (Exporting)';
                 netEl.title = "Net record: More production than consumption";
             }
         }
@@ -470,17 +470,36 @@
                     return null;
                 });
 
+                const pointBackgrounds = dataPoints.map(val => {
+                    if (val === null) return '#0f172a';
+                    if (metric === 'net' && val > 0) return '#fca5a5'; // Light red for net importer
+                    if (metric === 'net' && val < 0) return '#6ee7b7'; // Light green for net exporter
+                    return '#0f172a'; // Default
+                });
+
+                const pointBorderColors = dataPoints.map(val => {
+                    if (val === null) return baseColor;
+                    if (metric === 'net' && val > 0) return '#ef4444'; // Red border
+                    if (metric === 'net' && val < 0) return '#10b981'; // Green border
+                    return baseColor; // Default
+                });
+                
+                const pointRadii = dataPoints.map(val => {
+                    if (metric === 'net' && val !== null) return 5; // Slightly larger points for net view
+                    return 4;
+                });
+
                 datasets.push({
                     label: yearStr,
                     data: dataPoints,
                     borderColor: baseColor,
                     backgroundColor: baseColor + '33', // approx 20% opacity
                     borderWidth: 3,
-                    pointBackgroundColor: '#0f172a',
-                    pointBorderColor: baseColor,
+                    pointBackgroundColor: pointBackgrounds,
+                    pointBorderColor: pointBorderColors,
                     pointBorderWidth: 2,
-                    pointRadius: 4,
-                    pointHoverRadius: 6,
+                    pointRadius: pointRadii,
+                    pointHoverRadius: 7,
                     tension: 0.3, // Smooth curves
                     spanGaps: false
                 });
@@ -555,11 +574,37 @@
                 borderColor: 'rgba(255, 255, 255, 0.1)',
                 borderWidth: 1,
                 callbacks: {
+                    labelColor: function(context) {
+                        const metric = document.getElementById('metric-select')?.value;
+                        if (metric === 'net') {
+                            if (context.parsed.y > 0) return { backgroundColor: '#fca5a5', borderColor: '#ef4444' }; // Red
+                            if (context.parsed.y < 0) return { backgroundColor: '#6ee7b7', borderColor: '#10b981' }; // Green
+                        }
+                        return {
+                            backgroundColor: context.dataset.borderColor,
+                            borderColor: context.dataset.borderColor
+                        };
+                    },
                     label: function(context) {
+                        const metric = document.getElementById('metric-select')?.value;
                         let label = context.dataset.label || '';
                         if (label) label += ': ';
+                        
                         if (context.parsed.y !== null) {
-                            label += context.parsed.y.toLocaleString(undefined, {minimumFractionDigits: 1, maximumFractionDigits: 1});
+                            let valObj = context.parsed.y;
+                            let formattedVal = Math.abs(valObj).toLocaleString(undefined, {minimumFractionDigits: 1, maximumFractionDigits: 1});
+                            
+                            if (metric === 'net') {
+                                if (valObj > 0) {
+                                    label += '+' + formattedVal + ' (Importing)';
+                                } else if (valObj < 0) {
+                                    label += '-' + formattedVal + ' (Exporting)';
+                                } else {
+                                    label += formattedVal + ' (Neutral)';
+                                }
+                            } else {
+                                label += formattedVal;
+                            }
                         }
                         return label;
                     }
