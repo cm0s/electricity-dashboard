@@ -3,7 +3,7 @@ import json
 from collections import defaultdict
 import os
 
-input_file = 're-curves-21071726-01-06-2024-28-02-2026.csv'
+input_file = 're-curves.csv'
 output_file = 'daily_data.json'
 
 # Dictionary to hold consumption and production for each day
