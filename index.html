@@ -605,6 +605,28 @@
                             } else {
                                 label += formattedVal;
                             }
+
+                            // Calculate Year-over-Year percentage if in monthly view and previous year exists
+                            const isMonthlyView = document.getElementById('btn-monthly')?.classList.contains('active');
+                            if (isMonthlyView) {
+                                const currentYear = parseInt(context.dataset.label, 10);
+                                const previousYear = currentYear - 1;
+                                
+                                // Find dataset for previous year
+                                const prevDataset = context.chart.data.datasets.find(ds => parseInt(ds.label, 10) === previousYear);
+                                
+                                if (prevDataset) {
+                                    const prevVal = prevDataset.data[context.dataIndex]; // Same month
+                                    if (prevVal !== null && prevVal !== 0) {
+                                        const diff = valObj - prevVal;
+                                        // Use absolute value of previous year for denominator to handle negative net correctly
+                                        const percentDiff = (diff / Math.abs(prevVal)) * 100;
+                                        
+                                        const sign = percentDiff > 0 ? '+' : '';
+                                        label += ` (${sign}${percentDiff.toFixed(1)}% vs ${previousYear})`;
+                                    }
+                                }
+                            }
                         }
                         return label;
                     }
