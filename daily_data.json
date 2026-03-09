@@ -1,0 +1,3192 @@
+[
+  {
+    "date": "2024-06-01",
+    "consumption": 7.363,
+    "production": 32.922
+  },
+  {
+    "date": "2024-06-02",
+    "consumption": 8.01,
+    "production": 17.938
+  },
+  {
+    "date": "2024-06-03",
+    "consumption": 7.158,
+    "production": 32.388
+  },
+  {
+    "date": "2024-06-04",
+    "consumption": 4.514,
+    "production": 46.914
+  },
+  {
+    "date": "2024-06-05",
+    "consumption": 4.416,
+    "production": 38.471
+  },
+  {
+    "date": "2024-06-06",
+    "consumption": 6.562,
+    "production": 28.51
+  },
+  {
+    "date": "2024-06-07",
+    "consumption": 3.345,
+    "production": 33.686
+  },
+  {
+    "date": "2024-06-08",
+    "consumption": 8.601,
+    "production": 22.12
+  },
+  {
+    "date": "2024-06-09",
+    "consumption": 11.898,
+    "production": 31.74
+  },
+  {
+    "date": "2024-06-10",
+    "consumption": 6.71,
+    "production": 45.035
+  },
+  {
+    "date": "2024-06-11",
+    "consumption": 10.047,
+    "production": 18.116
+  },
+  {
+    "date": "2024-06-12",
+    "consumption": 9.206,
+    "production": 44.911
+  },
+  {
+    "date": "2024-06-13",
+    "consumption": 3.185,
+    "production": 49.663
+  },
+  {
+    "date": "2024-06-14",
+    "consumption": 7.186,
+    "production": 15.714
+  },
+  {
+    "date": "2024-06-15",
+    "consumption": 8.097,
+    "production": 33.946
+  },
+  {
+    "date": "2024-06-16",
+    "consumption": 4.251,
+    "production": 40.431
+  },
+  {
+    "date": "2024-06-17",
+    "consumption": 5.154,
+    "production": 27.342
+  },
+  {
+    "date": "2024-06-18",
+    "consumption": 3.646,
+    "production": 42.311
+  },
+  {
+    "date": "2024-06-19",
+    "consumption": 8.345,
+    "production": 39.817
+  },
+  {
+    "date": "2024-06-20",
+    "consumption": 6.186,
+    "production": 10.385
+  },
+  {
+    "date": "2024-06-21",
+    "consumption": 7.623,
+    "production": 18.924
+  },
+  {
+    "date": "2024-06-22",
+    "consumption": 8.699,
+    "production": 13.773
+  },
+  {
+    "date": "2024-06-23",
+    "consumption": 9.607,
+    "production": 22.112
+  },
+  {
+    "date": "2024-06-24",
+    "consumption": 6.468,
+    "production": 30.959
+  },
+  {
+    "date": "2024-06-25",
+    "consumption": 4.841,
+    "production": 40.734
+  },
+  {
+    "date": "2024-06-26",
+    "consumption": 10.432,
+    "production": 18.881
+  },
+  {
+    "date": "2024-06-27",
+    "consumption": 4.842,
+    "production": 40.141
+  },
+  {
+    "date": "2024-06-28",
+    "consumption": 6.798,
+    "production": 35.361
+  },
+  {
+    "date": "2024-06-29",
+    "consumption": 6.839,
+    "production": 16.24
+  },
+  {
+    "date": "2024-06-30",
+    "consumption": 9.544,
+    "production": 18.144
+  },
+  {
+    "date": "2024-07-01",
+    "consumption": 6.978,
+    "production": 30.432
+  },
+  {
+    "date": "2024-07-02",
+    "consumption": 7.216,
+    "production": 19.148
+  },
+  {
+    "date": "2024-07-03",
+    "consumption": 6.193,
+    "production": 15.805
+  },
+  {
+    "date": "2024-07-04",
+    "consumption": 5.422,
+    "production": 43.288
+  },
+  {
+    "date": "2024-07-05",
+    "consumption": 8.08,
+    "production": 37.697
+  },
+  {
+    "date": "2024-07-06",
+    "consumption": 9.75,
+    "production": 13.481
+  },
+  {
+    "date": "2024-07-07",
+    "consumption": 5.126,
+    "production": 27.701
+  },
+  {
+    "date": "2024-07-08",
+    "consumption": 4.058,
+    "production": 43.737
+  },
+  {
+    "date": "2024-07-09",
+    "consumption": 5.187,
+    "production": 46.162
+  },
+  {
+    "date": "2024-07-10",
+    "consumption": 2.966,
+    "production": 24.196
+  },
+  {
+    "date": "2024-07-11",
+    "consumption": 5.168,
+    "production": 36.275
+  },
+  {
+    "date": "2024-07-12",
+    "consumption": 8.514,
+    "production": 17.947
+  },
+  {
+    "date": "2024-07-13",
+    "consumption": 5.05,
+    "production": 43.471
+  },
+  {
+    "date": "2024-07-14",
+    "consumption": 7.68,
+    "production": 36.045
+  },
+  {
+    "date": "2024-07-15",
+    "consumption": 5.903,
+    "production": 32.259
+  },
+  {
+    "date": "2024-07-16",
+    "consumption": 3.316,
+    "production": 39.531
+  },
+  {
+    "date": "2024-07-17",
+    "consumption": 2.51,
+    "production": 41.733
+  },
+  {
+    "date": "2024-07-18",
+    "consumption": 4.679,
+    "production": 45.488
+  },
+  {
+    "date": "2024-07-19",
+    "consumption": 5.076,
+    "production": 34.146
+  },
+  {
+    "date": "2024-07-20",
+    "consumption": 7.194,
+    "production": 39.801
+  },
+  {
+    "date": "2024-07-21",
+    "consumption": 8.789,
+    "production": 31.4
+  },
+  {
+    "date": "2024-07-22",
+    "consumption": 9.665,
+    "production": 22.541
+  },
+  {
+    "date": "2024-07-23",
+    "consumption": 3.414,
+    "production": 43.731
+  },
+  {
+    "date": "2024-07-24",
+    "consumption": 4.358,
+    "production": 40.707
+  },
+  {
+    "date": "2024-07-25",
+    "consumption": 7.715,
+    "production": 42.943
+  },
+  {
+    "date": "2024-07-26",
+    "consumption": 4.059,
+    "production": 36.058
+  },
+  {
+    "date": "2024-07-27",
+    "consumption": 2.569,
+    "production": 31.842
+  },
+  {
+    "date": "2024-07-28",
+    "consumption": 1.36,
+    "production": 43.35
+  },
+  {
+    "date": "2024-07-29",
+    "consumption": 1.355,
+    "production": 46.293
+  },
+  {
+    "date": "2024-07-30",
+    "consumption": 1.38,
+    "production": 38.24
+  },
+  {
+    "date": "2024-07-31",
+    "consumption": 1.553,
+    "production": 25.884
+  },
+  {
+    "date": "2024-08-01",
+    "consumption": 1.518,
+    "production": 38.463
+  },
+  {
+    "date": "2024-08-02",
+    "consumption": 1.441,
+    "production": 41.968
+  },
+  {
+    "date": "2024-08-03",
+    "consumption": 1.395,
+    "production": 44.286
+  },
+  {
+    "date": "2024-08-04",
+    "consumption": 1.254,
+    "production": 42.492
+  },
+  {
+    "date": "2024-08-05",
+    "consumption": 1.27,
+    "production": 45.26
+  },
+  {
+    "date": "2024-08-06",
+    "consumption": 1.24,
+    "production": 44.528
+  },
+  {
+    "date": "2024-08-07",
+    "consumption": 1.39,
+    "production": 31.308
+  },
+  {
+    "date": "2024-08-08",
+    "consumption": 1.403,
+    "production": 36.106
+  },
+  {
+    "date": "2024-08-09",
+    "consumption": 1.289,
+    "production": 43.144
+  },
+  {
+    "date": "2024-08-10",
+    "consumption": 4.483,
+    "production": 43.057
+  },
+  {
+    "date": "2024-08-11",
+    "consumption": 5.51,
+    "production": 37.208
+  },
+  {
+    "date": "2024-08-12",
+    "consumption": 7.488,
+    "production": 35.954
+  },
+  {
+    "date": "2024-08-13",
+    "consumption": 12.393,
+    "production": 33.408
+  },
+  {
+    "date": "2024-08-14",
+    "consumption": 8.706,
+    "production": 28.076
+  },
+  {
+    "date": "2024-08-15",
+    "consumption": 7.467,
+    "production": 35.616
+  },
+  {
+    "date": "2024-08-16",
+    "consumption": 6.951,
+    "production": 30.822
+  },
+  {
+    "date": "2024-08-17",
+    "consumption": 9.14,
+    "production": 25.469
+  },
+  {
+    "date": "2024-08-18",
+    "consumption": 15.042,
+    "production": 9.167
+  },
+  {
+    "date": "2024-08-19",
+    "consumption": 5.896,
+    "production": 35.451
+  },
+  {
+    "date": "2024-08-20",
+    "consumption": 5.978,
+    "production": 30.606
+  },
+  {
+    "date": "2024-08-21",
+    "consumption": 7.628,
+    "production": 31.653
+  },
+  {
+    "date": "2024-08-22",
+    "consumption": 3.678,
+    "production": 37.622
+  },
+  {
+    "date": "2024-08-23",
+    "consumption": 5.081,
+    "production": 36.332
+  },
+  {
+    "date": "2024-08-24",
+    "consumption": 8.425,
+    "production": 31.025
+  },
+  {
+    "date": "2024-08-25",
+    "consumption": 10.084,
+    "production": 5.297
+  },
+  {
+    "date": "2024-08-26",
+    "consumption": 6.343,
+    "production": 26.085
+  },
+  {
+    "date": "2024-08-27",
+    "consumption": 6.491,
+    "production": 30.439
+  },
+  {
+    "date": "2024-08-28",
+    "consumption": 8.463,
+    "production": 31.621
+  },
+  {
+    "date": "2024-08-29",
+    "consumption": 7.806,
+    "production": 32.49
+  },
+  {
+    "date": "2024-08-30",
+    "consumption": 10.339,
+    "production": 28.298
+  },
+  {
+    "date": "2024-08-31",
+    "consumption": 9.85,
+    "production": 29.007
+  },
+  {
+    "date": "2024-09-01",
+    "consumption": 7.479,
+    "production": 20.477
+  },
+  {
+    "date": "2024-09-02",
+    "consumption": 6.347,
+    "production": 25.553
+  },
+  {
+    "date": "2024-09-03",
+    "consumption": 6.505,
+    "production": 31.475
+  },
+  {
+    "date": "2024-09-04",
+    "consumption": 12.85,
+    "production": 9.622
+  },
+  {
+    "date": "2024-09-05",
+    "consumption": 10.078,
+    "production": 5.845
+  },
+  {
+    "date": "2024-09-06",
+    "consumption": 6.837,
+    "production": 22.804
+  },
+  {
+    "date": "2024-09-07",
+    "consumption": 6.642,
+    "production": 29.525
+  },
+  {
+    "date": "2024-09-08",
+    "consumption": 5.643,
+    "production": 5.18
+  },
+  {
+    "date": "2024-09-09",
+    "consumption": 7.434,
+    "production": 9.824
+  },
+  {
+    "date": "2024-09-10",
+    "consumption": 9.08,
+    "production": 26.386
+  },
+  {
+    "date": "2024-09-11",
+    "consumption": 8.209,
+    "production": 5.373
+  },
+  {
+    "date": "2024-09-12",
+    "consumption": 6.749,
+    "production": 16.418
+  },
+  {
+    "date": "2024-09-13",
+    "consumption": 7.154,
+    "production": 20.471
+  },
+  {
+    "date": "2024-09-14",
+    "consumption": 6.561,
+    "production": 31.499
+  },
+  {
+    "date": "2024-09-15",
+    "consumption": 8.045,
+    "production": 29.273
+  },
+  {
+    "date": "2024-09-16",
+    "consumption": 7.685,
+    "production": 25.821
+  },
+  {
+    "date": "2024-09-17",
+    "consumption": 6.622,
+    "production": 26.541
+  },
+  {
+    "date": "2024-09-18",
+    "consumption": 5.382,
+    "production": 16.428
+  },
+  {
+    "date": "2024-09-19",
+    "consumption": 5.83,
+    "production": 25.307
+  },
+  {
+    "date": "2024-09-20",
+    "consumption": 7.603,
+    "production": 26.864
+  },
+  {
+    "date": "2024-09-21",
+    "consumption": 7.34,
+    "production": 25.392
+  },
+  {
+    "date": "2024-09-22",
+    "consumption": 12.636,
+    "production": 13.242
+  },
+  {
+    "date": "2024-09-23",
+    "consumption": 13.262,
+    "production": 5.163
+  },
+  {
+    "date": "2024-09-24",
+    "consumption": 8.235,
+    "production": 9.068
+  },
+  {
+    "date": "2024-09-25",
+    "consumption": 9.838,
+    "production": 12.292
+  },
+  {
+    "date": "2024-09-26",
+    "consumption": 9.905,
+    "production": 0.126
+  },
+  {
+    "date": "2024-09-27",
+    "consumption": 8.826,
+    "production": 10.76
+  },
+  {
+    "date": "2024-09-28",
+    "consumption": 7.26,
+    "production": 9.68
+  },
+  {
+    "date": "2024-09-29",
+    "consumption": 8.614,
+    "production": 13.25
+  },
+  {
+    "date": "2024-09-30",
+    "consumption": 13.696,
+    "production": 11.53
+  },
+  {
+    "date": "2024-10-01",
+    "consumption": 13.644,
+    "production": 0.706
+  },
+  {
+    "date": "2024-10-02",
+    "consumption": 8.625,
+    "production": 18.566
+  },
+  {
+    "date": "2024-10-03",
+    "consumption": 7.355,
+    "production": 19.727
+  },
+  {
+    "date": "2024-10-04",
+    "consumption": 10.137,
+    "production": 12.664
+  },
+  {
+    "date": "2024-10-05",
+    "consumption": 12.557,
+    "production": 18.244
+  },
+  {
+    "date": "2024-10-06",
+    "consumption": 12.49,
+    "production": 5.887
+  },
+  {
+    "date": "2024-10-07",
+    "consumption": 7.366,
+    "production": 9.978
+  },
+  {
+    "date": "2024-10-08",
+    "consumption": 13.306,
+    "production": 2.165
+  },
+  {
+    "date": "2024-10-09",
+    "consumption": 10.918,
+    "production": 6.65
+  },
+  {
+    "date": "2024-10-10",
+    "consumption": 6.602,
+    "production": 10.597
+  },
+  {
+    "date": "2024-10-11",
+    "consumption": 6.194,
+    "production": 19.738
+  },
+  {
+    "date": "2024-10-12",
+    "consumption": 13.094,
+    "production": 3.55
+  },
+  {
+    "date": "2024-10-13",
+    "consumption": 9.326,
+    "production": 14.003
+  },
+  {
+    "date": "2024-10-14",
+    "consumption": 12.71,
+    "production": 6.091
+  },
+  {
+    "date": "2024-10-15",
+    "consumption": 13.539,
+    "production": 9.986
+  },
+  {
+    "date": "2024-10-16",
+    "consumption": 11.505,
+    "production": 4.856
+  },
+  {
+    "date": "2024-10-17",
+    "consumption": 9.933,
+    "production": 6.474
+  },
+  {
+    "date": "2024-10-18",
+    "consumption": 6.968,
+    "production": 5.543
+  },
+  {
+    "date": "2024-10-19",
+    "consumption": 13.343,
+    "production": 4.278
+  },
+  {
+    "date": "2024-10-20",
+    "consumption": 4.876,
+    "production": 15.314
+  },
+  {
+    "date": "2024-10-21",
+    "consumption": 9.027,
+    "production": 12.158
+  },
+  {
+    "date": "2024-10-22",
+    "consumption": 9.341,
+    "production": 8.901
+  },
+  {
+    "date": "2024-10-23",
+    "consumption": 14.915,
+    "production": 3.934
+  },
+  {
+    "date": "2024-10-24",
+    "consumption": 13.208,
+    "production": 5.624
+  },
+  {
+    "date": "2024-10-25",
+    "consumption": 35.553,
+    "production": 5.646
+  },
+  {
+    "date": "2024-10-26",
+    "consumption": 15.475,
+    "production": 1.204
+  },
+  {
+    "date": "2024-10-27",
+    "consumption": 6.786,
+    "production": 12.603
+  },
+  {
+    "date": "2024-10-28",
+    "consumption": 16.158,
+    "production": 3.581
+  },
+  {
+    "date": "2024-10-29",
+    "consumption": 8.976,
+    "production": 3.38
+  },
+  {
+    "date": "2024-10-30",
+    "consumption": 38.727,
+    "production": 7.554
+  },
+  {
+    "date": "2024-10-31",
+    "consumption": 15.212,
+    "production": 0.721
+  },
+  {
+    "date": "2024-11-01",
+    "consumption": 34.931,
+    "production": 3.823
+  },
+  {
+    "date": "2024-11-02",
+    "consumption": 26.765,
+    "production": 0.236
+  },
+  {
+    "date": "2024-11-03",
+    "consumption": 10.494,
+    "production": 8.452
+  },
+  {
+    "date": "2024-11-04",
+    "consumption": 43.531,
+    "production": 0.0
+  },
+  {
+    "date": "2024-11-05",
+    "consumption": 47.217,
+    "production": 2.388
+  },
+  {
+    "date": "2024-11-06",
+    "consumption": 27.402,
+    "production": 3.349
+  },
+  {
+    "date": "2024-11-07",
+    "consumption": 16.092,
+    "production": 3.471
+  },
+  {
+    "date": "2024-11-08",
+    "consumption": 39.863,
+    "production": 5.209
+  },
+  {
+    "date": "2024-11-09",
+    "consumption": 35.631,
+    "production": 2.2
+  },
+  {
+    "date": "2024-11-10",
+    "consumption": 10.467,
+    "production": 6.29
+  },
+  {
+    "date": "2024-11-11",
+    "consumption": 43.214,
+    "production": 4.537
+  },
+  {
+    "date": "2024-11-12",
+    "consumption": 38.468,
+    "production": 6.292
+  },
+  {
+    "date": "2024-11-13",
+    "consumption": 42.664,
+    "production": 3.67
+  },
+  {
+    "date": "2024-11-14",
+    "consumption": 34.832,
+    "production": 5.051
+  },
+  {
+    "date": "2024-11-15",
+    "consumption": 43.106,
+    "production": 8.715
+  },
+  {
+    "date": "2024-11-16",
+    "consumption": 48.034,
+    "production": 5.24
+  },
+  {
+    "date": "2024-11-17",
+    "consumption": 43.742,
+    "production": 5.852
+  },
+  {
+    "date": "2024-11-18",
+    "consumption": 27.339,
+    "production": 1.161
+  },
+  {
+    "date": "2024-11-19",
+    "consumption": 40.57,
+    "production": 0.396
+  },
+  {
+    "date": "2024-11-20",
+    "consumption": 41.665,
+    "production": 4.519
+  },
+  {
+    "date": "2024-11-21",
+    "consumption": 51.396,
+    "production": 0.893
+  },
+  {
+    "date": "2024-11-22",
+    "consumption": 56.399,
+    "production": 0.003
+  },
+  {
+    "date": "2024-11-23",
+    "consumption": 55.743,
+    "production": 0.0
+  },
+  {
+    "date": "2024-11-24",
+    "consumption": 37.337,
+    "production": 0.988
+  },
+  {
+    "date": "2024-11-25",
+    "consumption": 29.528,
+    "production": 1.861
+  },
+  {
+    "date": "2024-11-26",
+    "consumption": 36.454,
+    "production": 0.263
+  },
+  {
+    "date": "2024-11-27",
+    "consumption": 52.497,
+    "production": 1.514
+  },
+  {
+    "date": "2024-11-28",
+    "consumption": 27.088,
+    "production": 0.173
+  },
+  {
+    "date": "2024-11-29",
+    "consumption": 24.968,
+    "production": 2.696
+  },
+  {
+    "date": "2024-11-30",
+    "consumption": 56.723,
+    "production": 1.418
+  },
+  {
+    "date": "2024-12-01",
+    "consumption": 44.364,
+    "production": 1.315
+  },
+  {
+    "date": "2024-12-02",
+    "consumption": 56.867,
+    "production": 0.0
+  },
+  {
+    "date": "2024-12-03",
+    "consumption": 51.452,
+    "production": 0.0
+  },
+  {
+    "date": "2024-12-04",
+    "consumption": 55.726,
+    "production": 2.343
+  },
+  {
+    "date": "2024-12-05",
+    "consumption": 27.889,
+    "production": 3.756
+  },
+  {
+    "date": "2024-12-06",
+    "consumption": 41.142,
+    "production": 3.944
+  },
+  {
+    "date": "2024-12-07",
+    "consumption": 54.84,
+    "production": 0.0
+  },
+  {
+    "date": "2024-12-08",
+    "consumption": 24.221,
+    "production": 0.036
+  },
+  {
+    "date": "2024-12-09",
+    "consumption": 66.916,
+    "production": 0.0
+  },
+  {
+    "date": "2024-12-10",
+    "consumption": 41.905,
+    "production": 0.047
+  },
+  {
+    "date": "2024-12-11",
+    "consumption": 56.574,
+    "production": 0.526
+  },
+  {
+    "date": "2024-12-12",
+    "consumption": 54.768,
+    "production": 0.641
+  },
+  {
+    "date": "2024-12-13",
+    "consumption": 56.173,
+    "production": 0.946
+  },
+  {
+    "date": "2024-12-14",
+    "consumption": 59.333,
+    "production": 0.001
+  },
+  {
+    "date": "2024-12-15",
+    "consumption": 52.298,
+    "production": 2.415
+  },
+  {
+    "date": "2024-12-16",
+    "consumption": 53.185,
+    "production": 2.017
+  },
+  {
+    "date": "2024-12-17",
+    "consumption": 57.714,
+    "production": 1.017
+  },
+  {
+    "date": "2024-12-18",
+    "consumption": 70.81,
+    "production": 1.404
+  },
+  {
+    "date": "2024-12-19",
+    "consumption": 63.389,
+    "production": 0.083
+  },
+  {
+    "date": "2024-12-20",
+    "consumption": 44.554,
+    "production": 0.092
+  },
+  {
+    "date": "2024-12-21",
+    "consumption": 61.772,
+    "production": 0.276
+  },
+  {
+    "date": "2024-12-22",
+    "consumption": 55.081,
+    "production": 0.01
+  },
+  {
+    "date": "2024-12-23",
+    "consumption": 54.258,
+    "production": 0.238
+  },
+  {
+    "date": "2024-12-24",
+    "consumption": 54.254,
+    "production": 1.931
+  },
+  {
+    "date": "2024-12-25",
+    "consumption": 43.787,
+    "production": 1.941
+  },
+  {
+    "date": "2024-12-26",
+    "consumption": 59.956,
+    "production": 0.714
+  },
+  {
+    "date": "2024-12-27",
+    "consumption": 63.674,
+    "production": 1.201
+  },
+  {
+    "date": "2024-12-28",
+    "consumption": 64.943,
+    "production": 1.133
+  },
+  {
+    "date": "2024-12-29",
+    "consumption": 72.054,
+    "production": 1.455
+  },
+  {
+    "date": "2024-12-30",
+    "consumption": 100.117,
+    "production": 0.397
+  },
+  {
+    "date": "2024-12-31",
+    "consumption": 70.416,
+    "production": 0.0
+  },
+  {
+    "date": "2025-01-01",
+    "consumption": 53.122,
+    "production": 0.335
+  },
+  {
+    "date": "2025-01-02",
+    "consumption": 53.778,
+    "production": 1.371
+  },
+  {
+    "date": "2025-01-03",
+    "consumption": 54.248,
+    "production": 0.228
+  },
+  {
+    "date": "2025-01-04",
+    "consumption": 67.348,
+    "production": 0.906
+  },
+  {
+    "date": "2025-01-05",
+    "consumption": 49.8,
+    "production": 4.615
+  },
+  {
+    "date": "2025-01-06",
+    "consumption": 59.826,
+    "production": 0.0
+  },
+  {
+    "date": "2025-01-07",
+    "consumption": 45.807,
+    "production": 1.848
+  },
+  {
+    "date": "2025-01-08",
+    "consumption": 55.631,
+    "production": 0.019
+  },
+  {
+    "date": "2025-01-09",
+    "consumption": 47.727,
+    "production": 0.029
+  },
+  {
+    "date": "2025-01-10",
+    "consumption": 54.536,
+    "production": 0.004
+  },
+  {
+    "date": "2025-01-11",
+    "consumption": 46.465,
+    "production": 2.879
+  },
+  {
+    "date": "2025-01-12",
+    "consumption": 73.308,
+    "production": 3.942
+  },
+  {
+    "date": "2025-01-13",
+    "consumption": 81.31,
+    "production": 3.902
+  },
+  {
+    "date": "2025-01-14",
+    "consumption": 72.209,
+    "production": 4.795
+  },
+  {
+    "date": "2025-01-15",
+    "consumption": 72.026,
+    "production": 1.464
+  },
+  {
+    "date": "2025-01-16",
+    "consumption": 69.846,
+    "production": 3.641
+  },
+  {
+    "date": "2025-01-17",
+    "consumption": 72.957,
+    "production": 5.691
+  },
+  {
+    "date": "2025-01-18",
+    "consumption": 73.393,
+    "production": 5.537
+  },
+  {
+    "date": "2025-01-19",
+    "consumption": 68.043,
+    "production": 0.0
+  },
+  {
+    "date": "2025-01-20",
+    "consumption": 63.283,
+    "production": 3.148
+  },
+  {
+    "date": "2025-01-21",
+    "consumption": 71.363,
+    "production": 1.27
+  },
+  {
+    "date": "2025-01-22",
+    "consumption": 39.596,
+    "production": 0.0
+  },
+  {
+    "date": "2025-01-23",
+    "consumption": 53.659,
+    "production": 5.843
+  },
+  {
+    "date": "2025-01-24",
+    "consumption": 55.375,
+    "production": 4.518
+  },
+  {
+    "date": "2025-01-25",
+    "consumption": 48.52,
+    "production": 2.927
+  },
+  {
+    "date": "2025-01-26",
+    "consumption": 48.493,
+    "production": 3.86
+  },
+  {
+    "date": "2025-01-27",
+    "consumption": 52.08,
+    "production": 0.024
+  },
+  {
+    "date": "2025-01-28",
+    "consumption": 51.842,
+    "production": 0.023
+  },
+  {
+    "date": "2025-01-29",
+    "consumption": 40.056,
+    "production": 5.907
+  },
+  {
+    "date": "2025-01-30",
+    "consumption": 48.942,
+    "production": 1.24
+  },
+  {
+    "date": "2025-01-31",
+    "consumption": 45.999,
+    "production": 0.238
+  },
+  {
+    "date": "2025-02-01",
+    "consumption": 57.808,
+    "production": 0.361
+  },
+  {
+    "date": "2025-02-02",
+    "consumption": 47.132,
+    "production": 6.063
+  },
+  {
+    "date": "2025-02-03",
+    "consumption": 63.751,
+    "production": 4.492
+  },
+  {
+    "date": "2025-02-04",
+    "consumption": 54.206,
+    "production": 3.585
+  },
+  {
+    "date": "2025-02-05",
+    "consumption": 54.768,
+    "production": 6.579
+  },
+  {
+    "date": "2025-02-06",
+    "consumption": 67.868,
+    "production": 1.079
+  },
+  {
+    "date": "2025-02-07",
+    "consumption": 65.721,
+    "production": 8.734
+  },
+  {
+    "date": "2025-02-08",
+    "consumption": 73.039,
+    "production": 3.401
+  },
+  {
+    "date": "2025-02-09",
+    "consumption": 60.628,
+    "production": 10.736
+  },
+  {
+    "date": "2025-02-10",
+    "consumption": 57.76,
+    "production": 1.835
+  },
+  {
+    "date": "2025-02-11",
+    "consumption": 56.686,
+    "production": 0.163
+  },
+  {
+    "date": "2025-02-12",
+    "consumption": 50.712,
+    "production": 2.245
+  },
+  {
+    "date": "2025-02-13",
+    "consumption": 53.633,
+    "production": 0.168
+  },
+  {
+    "date": "2025-02-14",
+    "consumption": 54.967,
+    "production": 12.219
+  },
+  {
+    "date": "2025-02-15",
+    "consumption": 56.699,
+    "production": 10.776
+  },
+  {
+    "date": "2025-02-16",
+    "consumption": 55.321,
+    "production": 12.112
+  },
+  {
+    "date": "2025-02-17",
+    "consumption": 64.657,
+    "production": 1.386
+  },
+  {
+    "date": "2025-02-18",
+    "consumption": 48.848,
+    "production": 8.802
+  },
+  {
+    "date": "2025-02-19",
+    "consumption": 53.676,
+    "production": 7.292
+  },
+  {
+    "date": "2025-02-20",
+    "consumption": 43.637,
+    "production": 10.059
+  },
+  {
+    "date": "2025-02-21",
+    "consumption": 38.737,
+    "production": 7.57
+  },
+  {
+    "date": "2025-02-22",
+    "consumption": 46.192,
+    "production": 0.594
+  },
+  {
+    "date": "2025-02-23",
+    "consumption": 32.785,
+    "production": 3.709
+  },
+  {
+    "date": "2025-02-24",
+    "consumption": 49.774,
+    "production": 4.2
+  },
+  {
+    "date": "2025-02-25",
+    "consumption": 22.536,
+    "production": 2.225
+  },
+  {
+    "date": "2025-02-26",
+    "consumption": 50.565,
+    "production": 9.25
+  },
+  {
+    "date": "2025-02-27",
+    "consumption": 42.463,
+    "production": 12.114
+  },
+  {
+    "date": "2025-02-28",
+    "consumption": 50.294,
+    "production": 8.98
+  },
+  {
+    "date": "2025-03-01",
+    "consumption": 23.746,
+    "production": 11.68
+  },
+  {
+    "date": "2025-03-02",
+    "consumption": 37.157,
+    "production": 11.527
+  },
+  {
+    "date": "2025-03-03",
+    "consumption": 29.972,
+    "production": 9.603
+  },
+  {
+    "date": "2025-03-04",
+    "consumption": 30.652,
+    "production": 11.467
+  },
+  {
+    "date": "2025-03-05",
+    "consumption": 34.739,
+    "production": 11.95
+  },
+  {
+    "date": "2025-03-06",
+    "consumption": 17.796,
+    "production": 6.122
+  },
+  {
+    "date": "2025-03-07",
+    "consumption": 23.189,
+    "production": 14.497
+  },
+  {
+    "date": "2025-03-08",
+    "consumption": 14.304,
+    "production": 9.906
+  },
+  {
+    "date": "2025-03-09",
+    "consumption": 10.75,
+    "production": 20.616
+  },
+  {
+    "date": "2025-03-10",
+    "consumption": 16.523,
+    "production": 8.609
+  },
+  {
+    "date": "2025-03-11",
+    "consumption": 47.618,
+    "production": 4.96
+  },
+  {
+    "date": "2025-03-12",
+    "consumption": 34.565,
+    "production": 7.725
+  },
+  {
+    "date": "2025-03-13",
+    "consumption": 21.694,
+    "production": 7.121
+  },
+  {
+    "date": "2025-03-14",
+    "consumption": 28.799,
+    "production": 1.445
+  },
+  {
+    "date": "2025-03-15",
+    "consumption": 40.156,
+    "production": 0.541
+  },
+  {
+    "date": "2025-03-16",
+    "consumption": 37.559,
+    "production": 5.195
+  },
+  {
+    "date": "2025-03-17",
+    "consumption": 43.305,
+    "production": 5.672
+  },
+  {
+    "date": "2025-03-18",
+    "consumption": 37.514,
+    "production": 8.602
+  },
+  {
+    "date": "2025-03-19",
+    "consumption": 23.945,
+    "production": 11.596
+  },
+  {
+    "date": "2025-03-20",
+    "consumption": 19.347,
+    "production": 2.262
+  },
+  {
+    "date": "2025-03-21",
+    "consumption": 29.378,
+    "production": 16.197
+  },
+  {
+    "date": "2025-03-22",
+    "consumption": 21.171,
+    "production": 12.163
+  },
+  {
+    "date": "2025-03-23",
+    "consumption": 33.785,
+    "production": 17.577
+  },
+  {
+    "date": "2025-03-24",
+    "consumption": 9.04,
+    "production": 10.001
+  },
+  {
+    "date": "2025-03-25",
+    "consumption": 14.634,
+    "production": 7.853
+  },
+  {
+    "date": "2025-03-26",
+    "consumption": 33.024,
+    "production": 18.123
+  },
+  {
+    "date": "2025-03-27",
+    "consumption": 6.23,
+    "production": 26.311
+  },
+  {
+    "date": "2025-03-28",
+    "consumption": 10.105,
+    "production": 19.016
+  },
+  {
+    "date": "2025-03-29",
+    "consumption": 11.853,
+    "production": 18.435
+  },
+  {
+    "date": "2025-03-30",
+    "consumption": 37.114,
+    "production": 18.045
+  },
+  {
+    "date": "2025-03-31",
+    "consumption": 9.655,
+    "production": 26.203
+  },
+  {
+    "date": "2025-04-01",
+    "consumption": 14.564,
+    "production": 12.447
+  },
+  {
+    "date": "2025-04-02",
+    "consumption": 14.611,
+    "production": 23.613
+  },
+  {
+    "date": "2025-04-03",
+    "consumption": 12.872,
+    "production": 15.17
+  },
+  {
+    "date": "2025-04-04",
+    "consumption": 15.23,
+    "production": 32.188
+  },
+  {
+    "date": "2025-04-05",
+    "consumption": 24.647,
+    "production": 26.823
+  },
+  {
+    "date": "2025-04-06",
+    "consumption": 7.019,
+    "production": 31.288
+  },
+  {
+    "date": "2025-04-07",
+    "consumption": 7.023,
+    "production": 32.458
+  },
+  {
+    "date": "2025-04-08",
+    "consumption": 6.711,
+    "production": 25.488
+  },
+  {
+    "date": "2025-04-09",
+    "consumption": 8.054,
+    "production": 26.005
+  },
+  {
+    "date": "2025-04-10",
+    "consumption": 13.356,
+    "production": 19.875
+  },
+  {
+    "date": "2025-04-11",
+    "consumption": 6.496,
+    "production": 33.688
+  },
+  {
+    "date": "2025-04-12",
+    "consumption": 10.154,
+    "production": 18.384
+  },
+  {
+    "date": "2025-04-13",
+    "consumption": 8.023,
+    "production": 9.776
+  },
+  {
+    "date": "2025-04-14",
+    "consumption": 11.234,
+    "production": 19.051
+  },
+  {
+    "date": "2025-04-15",
+    "consumption": 7.333,
+    "production": 20.281
+  },
+  {
+    "date": "2025-04-16",
+    "consumption": 8.258,
+    "production": 5.774
+  },
+  {
+    "date": "2025-04-17",
+    "consumption": 8.833,
+    "production": 7.308
+  },
+  {
+    "date": "2025-04-18",
+    "consumption": 14.186,
+    "production": 32.131
+  },
+  {
+    "date": "2025-04-19",
+    "consumption": 6.625,
+    "production": 34.816
+  },
+  {
+    "date": "2025-04-20",
+    "consumption": 7.147,
+    "production": 26.507
+  },
+  {
+    "date": "2025-04-21",
+    "consumption": 6.956,
+    "production": 24.318
+  },
+  {
+    "date": "2025-04-22",
+    "consumption": 4.705,
+    "production": 37.718
+  },
+  {
+    "date": "2025-04-23",
+    "consumption": 10.018,
+    "production": 17.332
+  },
+  {
+    "date": "2025-04-24",
+    "consumption": 9.098,
+    "production": 12.16
+  },
+  {
+    "date": "2025-04-25",
+    "consumption": 4.589,
+    "production": 23.976
+  },
+  {
+    "date": "2025-04-26",
+    "consumption": 6.704,
+    "production": 35.757
+  },
+  {
+    "date": "2025-04-27",
+    "consumption": 10.159,
+    "production": 29.241
+  },
+  {
+    "date": "2025-04-28",
+    "consumption": 6.32,
+    "production": 38.523
+  },
+  {
+    "date": "2025-04-29",
+    "consumption": 5.396,
+    "production": 38.113
+  },
+  {
+    "date": "2025-04-30",
+    "consumption": 11.464,
+    "production": 35.15
+  },
+  {
+    "date": "2025-05-01",
+    "consumption": 7.558,
+    "production": 32.794
+  },
+  {
+    "date": "2025-05-02",
+    "consumption": 7.853,
+    "production": 36.402
+  },
+  {
+    "date": "2025-05-03",
+    "consumption": 9.568,
+    "production": 22.581
+  },
+  {
+    "date": "2025-05-04",
+    "consumption": 7.761,
+    "production": 20.959
+  },
+  {
+    "date": "2025-05-05",
+    "consumption": 6.0,
+    "production": 15.039
+  },
+  {
+    "date": "2025-05-06",
+    "consumption": 4.712,
+    "production": 17.072
+  },
+  {
+    "date": "2025-05-07",
+    "consumption": 8.349,
+    "production": 7.383
+  },
+  {
+    "date": "2025-05-08",
+    "consumption": 7.375,
+    "production": 22.377
+  },
+  {
+    "date": "2025-05-09",
+    "consumption": 9.147,
+    "production": 36.753
+  },
+  {
+    "date": "2025-05-10",
+    "consumption": 8.906,
+    "production": 43.833
+  },
+  {
+    "date": "2025-05-11",
+    "consumption": 6.342,
+    "production": 37.934
+  },
+  {
+    "date": "2025-05-12",
+    "consumption": 8.78,
+    "production": 6.71
+  },
+  {
+    "date": "2025-05-13",
+    "consumption": 5.226,
+    "production": 35.882
+  },
+  {
+    "date": "2025-05-14",
+    "consumption": 6.277,
+    "production": 43.002
+  },
+  {
+    "date": "2025-05-15",
+    "consumption": 4.442,
+    "production": 40.893
+  },
+  {
+    "date": "2025-05-16",
+    "consumption": 4.488,
+    "production": 47.77
+  },
+  {
+    "date": "2025-05-17",
+    "consumption": 6.254,
+    "production": 43.704
+  },
+  {
+    "date": "2025-05-18",
+    "consumption": 6.579,
+    "production": 40.885
+  },
+  {
+    "date": "2025-05-19",
+    "consumption": 5.026,
+    "production": 31.539
+  },
+  {
+    "date": "2025-05-20",
+    "consumption": 6.02,
+    "production": 10.602
+  },
+  {
+    "date": "2025-05-21",
+    "consumption": 7.025,
+    "production": 22.95
+  },
+  {
+    "date": "2025-05-22",
+    "consumption": 5.922,
+    "production": 11.415
+  },
+  {
+    "date": "2025-05-23",
+    "consumption": 3.425,
+    "production": 24.893
+  },
+  {
+    "date": "2025-05-24",
+    "consumption": 6.155,
+    "production": 39.834
+  },
+  {
+    "date": "2025-05-25",
+    "consumption": 7.631,
+    "production": 24.034
+  },
+  {
+    "date": "2025-05-26",
+    "consumption": 5.593,
+    "production": 31.541
+  },
+  {
+    "date": "2025-05-27",
+    "consumption": 4.826,
+    "production": 32.111
+  },
+  {
+    "date": "2025-05-28",
+    "consumption": 4.942,
+    "production": 13.552
+  },
+  {
+    "date": "2025-05-29",
+    "consumption": 1.936,
+    "production": 46.641
+  },
+  {
+    "date": "2025-05-30",
+    "consumption": 3.335,
+    "production": 49.507
+  },
+  {
+    "date": "2025-05-31",
+    "consumption": 7.198,
+    "production": 39.383
+  },
+  {
+    "date": "2025-06-01",
+    "consumption": 6.222,
+    "production": 31.859
+  },
+  {
+    "date": "2025-06-02",
+    "consumption": 7.99,
+    "production": 15.434
+  },
+  {
+    "date": "2025-06-03",
+    "consumption": 5.538,
+    "production": 28.542
+  },
+  {
+    "date": "2025-06-04",
+    "consumption": 10.658,
+    "production": 17.023
+  },
+  {
+    "date": "2025-06-05",
+    "consumption": 6.045,
+    "production": 22.735
+  },
+  {
+    "date": "2025-06-06",
+    "consumption": 4.741,
+    "production": 20.313
+  },
+  {
+    "date": "2025-06-07",
+    "consumption": 10.1,
+    "production": 14.472
+  },
+  {
+    "date": "2025-06-08",
+    "consumption": 5.418,
+    "production": 43.562
+  },
+  {
+    "date": "2025-06-09",
+    "consumption": 3.484,
+    "production": 44.879
+  },
+  {
+    "date": "2025-06-10",
+    "consumption": 2.689,
+    "production": 40.702
+  },
+  {
+    "date": "2025-06-11",
+    "consumption": 5.262,
+    "production": 43.161
+  },
+  {
+    "date": "2025-06-12",
+    "consumption": 3.379,
+    "production": 44.683
+  },
+  {
+    "date": "2025-06-13",
+    "consumption": 4.443,
+    "production": 39.569
+  },
+  {
+    "date": "2025-06-14",
+    "consumption": 6.179,
+    "production": 39.901
+  },
+  {
+    "date": "2025-06-15",
+    "consumption": 8.304,
+    "production": 32.339
+  },
+  {
+    "date": "2025-06-16",
+    "consumption": 4.346,
+    "production": 37.773
+  },
+  {
+    "date": "2025-06-17",
+    "consumption": 3.766,
+    "production": 49.782
+  },
+  {
+    "date": "2025-06-18",
+    "consumption": 5.292,
+    "production": 41.592
+  },
+  {
+    "date": "2025-06-19",
+    "consumption": 2.699,
+    "production": 44.539
+  },
+  {
+    "date": "2025-06-20",
+    "consumption": 4.391,
+    "production": 42.292
+  },
+  {
+    "date": "2025-06-21",
+    "consumption": 8.071,
+    "production": 31.715
+  },
+  {
+    "date": "2025-06-22",
+    "consumption": 8.548,
+    "production": 42.864
+  },
+  {
+    "date": "2025-06-23",
+    "consumption": 7.53,
+    "production": 37.391
+  },
+  {
+    "date": "2025-06-24",
+    "consumption": 3.291,
+    "production": 47.851
+  },
+  {
+    "date": "2025-06-25",
+    "consumption": 3.713,
+    "production": 44.475
+  },
+  {
+    "date": "2025-06-26",
+    "consumption": 4.378,
+    "production": 33.136
+  },
+  {
+    "date": "2025-06-27",
+    "consumption": 3.828,
+    "production": 39.028
+  },
+  {
+    "date": "2025-06-28",
+    "consumption": 10.285,
+    "production": 41.384
+  },
+  {
+    "date": "2025-06-29",
+    "consumption": 5.796,
+    "production": 43.672
+  },
+  {
+    "date": "2025-06-30",
+    "consumption": 5.813,
+    "production": 40.145
+  },
+  {
+    "date": "2025-07-01",
+    "consumption": 8.568,
+    "production": 43.146
+  },
+  {
+    "date": "2025-07-02",
+    "consumption": 3.746,
+    "production": 45.941
+  },
+  {
+    "date": "2025-07-03",
+    "consumption": 5.45,
+    "production": 40.676
+  },
+  {
+    "date": "2025-07-04",
+    "consumption": 4.484,
+    "production": 41.722
+  },
+  {
+    "date": "2025-07-05",
+    "consumption": 8.704,
+    "production": 40.33
+  },
+  {
+    "date": "2025-07-06",
+    "consumption": 5.409,
+    "production": 16.432
+  },
+  {
+    "date": "2025-07-07",
+    "consumption": 5.853,
+    "production": 24.66
+  },
+  {
+    "date": "2025-07-08",
+    "consumption": 5.162,
+    "production": 18.977
+  },
+  {
+    "date": "2025-07-09",
+    "consumption": 4.451,
+    "production": 45.899
+  },
+  {
+    "date": "2025-07-10",
+    "consumption": 4.38,
+    "production": 44.149
+  },
+  {
+    "date": "2025-07-11",
+    "consumption": 3.6,
+    "production": 42.248
+  },
+  {
+    "date": "2025-07-12",
+    "consumption": 5.814,
+    "production": 46.521
+  },
+  {
+    "date": "2025-07-13",
+    "consumption": 6.361,
+    "production": 37.411
+  },
+  {
+    "date": "2025-07-14",
+    "consumption": 6.77,
+    "production": 40.824
+  },
+  {
+    "date": "2025-07-15",
+    "consumption": 5.379,
+    "production": 36.283
+  },
+  {
+    "date": "2025-07-16",
+    "consumption": 5.495,
+    "production": 24.536
+  },
+  {
+    "date": "2025-07-17",
+    "consumption": 6.655,
+    "production": 43.284
+  },
+  {
+    "date": "2025-07-18",
+    "consumption": 7.468,
+    "production": 37.091
+  },
+  {
+    "date": "2025-07-19",
+    "consumption": 5.22,
+    "production": 24.142
+  },
+  {
+    "date": "2025-07-20",
+    "consumption": 1.323,
+    "production": 36.479
+  },
+  {
+    "date": "2025-07-21",
+    "consumption": 0.882,
+    "production": 37.027
+  },
+  {
+    "date": "2025-07-22",
+    "consumption": 0.86,
+    "production": 50.168
+  },
+  {
+    "date": "2025-07-23",
+    "consumption": 0.851,
+    "production": 41.514
+  },
+  {
+    "date": "2025-07-24",
+    "consumption": 1.062,
+    "production": 37.893
+  },
+  {
+    "date": "2025-07-25",
+    "consumption": 1.093,
+    "production": 38.497
+  },
+  {
+    "date": "2025-07-26",
+    "consumption": 3.535,
+    "production": 26.184
+  },
+  {
+    "date": "2025-07-27",
+    "consumption": 1.275,
+    "production": 28.308
+  },
+  {
+    "date": "2025-07-28",
+    "consumption": 0.941,
+    "production": 18.879
+  },
+  {
+    "date": "2025-07-29",
+    "consumption": 0.784,
+    "production": 45.617
+  },
+  {
+    "date": "2025-07-30",
+    "consumption": 0.799,
+    "production": 32.51
+  },
+  {
+    "date": "2025-07-31",
+    "consumption": 1.385,
+    "production": 36.78
+  },
+  {
+    "date": "2025-08-01",
+    "consumption": 0.826,
+    "production": 39.708
+  },
+  {
+    "date": "2025-08-02",
+    "consumption": 5.377,
+    "production": 31.852
+  },
+  {
+    "date": "2025-08-03",
+    "consumption": 6.629,
+    "production": 29.142
+  },
+  {
+    "date": "2025-08-04",
+    "consumption": 5.753,
+    "production": 32.174
+  },
+  {
+    "date": "2025-08-05",
+    "consumption": 4.121,
+    "production": 33.494
+  },
+  {
+    "date": "2025-08-06",
+    "consumption": 4.123,
+    "production": 30.345
+  },
+  {
+    "date": "2025-08-07",
+    "consumption": 4.655,
+    "production": 39.474
+  },
+  {
+    "date": "2025-08-08",
+    "consumption": 5.05,
+    "production": 37.035
+  },
+  {
+    "date": "2025-08-09",
+    "consumption": 7.1,
+    "production": 38.069
+  },
+  {
+    "date": "2025-08-10",
+    "consumption": 6.906,
+    "production": 37.694
+  },
+  {
+    "date": "2025-08-11",
+    "consumption": 5.417,
+    "production": 37.367
+  },
+  {
+    "date": "2025-08-12",
+    "consumption": 7.304,
+    "production": 35.064
+  },
+  {
+    "date": "2025-08-13",
+    "consumption": 4.227,
+    "production": 34.881
+  },
+  {
+    "date": "2025-08-14",
+    "consumption": 7.543,
+    "production": 36.738
+  },
+  {
+    "date": "2025-08-15",
+    "consumption": 2.754,
+    "production": 33.653
+  },
+  {
+    "date": "2025-08-16",
+    "consumption": 7.763,
+    "production": 30.534
+  },
+  {
+    "date": "2025-08-17",
+    "consumption": 7.614,
+    "production": 36.978
+  },
+  {
+    "date": "2025-08-18",
+    "consumption": 4.994,
+    "production": 35.716
+  },
+  {
+    "date": "2025-08-19",
+    "consumption": 9.458,
+    "production": 17.581
+  },
+  {
+    "date": "2025-08-20",
+    "consumption": 7.728,
+    "production": 7.405
+  },
+  {
+    "date": "2025-08-21",
+    "consumption": 4.56,
+    "production": 10.648
+  },
+  {
+    "date": "2025-08-22",
+    "consumption": 4.361,
+    "production": 32.727
+  },
+  {
+    "date": "2025-08-23",
+    "consumption": 11.037,
+    "production": 28.336
+  },
+  {
+    "date": "2025-08-24",
+    "consumption": 6.631,
+    "production": 36.718
+  },
+  {
+    "date": "2025-08-25",
+    "consumption": 4.383,
+    "production": 34.353
+  },
+  {
+    "date": "2025-08-26",
+    "consumption": 5.678,
+    "production": 31.354
+  },
+  {
+    "date": "2025-08-27",
+    "consumption": 10.331,
+    "production": 15.157
+  },
+  {
+    "date": "2025-08-28",
+    "consumption": 9.857,
+    "production": 12.465
+  },
+  {
+    "date": "2025-08-29",
+    "consumption": 5.407,
+    "production": 28.512
+  },
+  {
+    "date": "2025-08-30",
+    "consumption": 7.53,
+    "production": 23.115
+  },
+  {
+    "date": "2025-08-31",
+    "consumption": 4.212,
+    "production": 33.374
+  },
+  {
+    "date": "2025-09-01",
+    "consumption": 10.056,
+    "production": 12.262
+  },
+  {
+    "date": "2025-09-02",
+    "consumption": 7.275,
+    "production": 24.315
+  },
+  {
+    "date": "2025-09-03",
+    "consumption": 8.048,
+    "production": 30.923
+  },
+  {
+    "date": "2025-09-04",
+    "consumption": 7.958,
+    "production": 15.474
+  },
+  {
+    "date": "2025-09-05",
+    "consumption": 7.377,
+    "production": 23.039
+  },
+  {
+    "date": "2025-09-06",
+    "consumption": 9.032,
+    "production": 28.374
+  },
+  {
+    "date": "2025-09-07",
+    "consumption": 4.72,
+    "production": 32.368
+  },
+  {
+    "date": "2025-09-08",
+    "consumption": 10.414,
+    "production": 7.71
+  },
+  {
+    "date": "2025-09-09",
+    "consumption": 5.037,
+    "production": 23.915
+  },
+  {
+    "date": "2025-09-10",
+    "consumption": 8.032,
+    "production": 19.235
+  },
+  {
+    "date": "2025-09-11",
+    "consumption": 7.043,
+    "production": 24.979
+  },
+  {
+    "date": "2025-09-12",
+    "consumption": 6.306,
+    "production": 24.241
+  },
+  {
+    "date": "2025-09-13",
+    "consumption": 7.595,
+    "production": 12.29
+  },
+  {
+    "date": "2025-09-14",
+    "consumption": 8.563,
+    "production": 25.394
+  },
+  {
+    "date": "2025-09-15",
+    "consumption": 9.675,
+    "production": 26.025
+  },
+  {
+    "date": "2025-09-16",
+    "consumption": 5.747,
+    "production": 26.932
+  },
+  {
+    "date": "2025-09-17",
+    "consumption": 9.521,
+    "production": 22.155
+  },
+  {
+    "date": "2025-09-18",
+    "consumption": 5.122,
+    "production": 25.84
+  },
+  {
+    "date": "2025-09-19",
+    "consumption": 7.894,
+    "production": 23.781
+  },
+  {
+    "date": "2025-09-20",
+    "consumption": 10.788,
+    "production": 23.354
+  },
+  {
+    "date": "2025-09-21",
+    "consumption": 8.307,
+    "production": 10.119
+  },
+  {
+    "date": "2025-09-22",
+    "consumption": 11.456,
+    "production": 4.989
+  },
+  {
+    "date": "2025-09-23",
+    "consumption": 8.307,
+    "production": 6.914
+  },
+  {
+    "date": "2025-09-24",
+    "consumption": 10.125,
+    "production": 8.374
+  },
+  {
+    "date": "2025-09-25",
+    "consumption": 5.7,
+    "production": 17.219
+  },
+  {
+    "date": "2025-09-26",
+    "consumption": 11.806,
+    "production": 2.145
+  },
+  {
+    "date": "2025-09-27",
+    "consumption": 11.118,
+    "production": 17.981
+  },
+  {
+    "date": "2025-09-28",
+    "consumption": 6.919,
+    "production": 19.452
+  },
+  {
+    "date": "2025-09-29",
+    "consumption": 9.114,
+    "production": 16.093
+  },
+  {
+    "date": "2025-09-30",
+    "consumption": 12.441,
+    "production": 20.422
+  },
+  {
+    "date": "2025-10-01",
+    "consumption": 9.022,
+    "production": 22.747
+  },
+  {
+    "date": "2025-10-02",
+    "consumption": 5.743,
+    "production": 20.621
+  },
+  {
+    "date": "2025-10-03",
+    "consumption": 10.56,
+    "production": 12.378
+  },
+  {
+    "date": "2025-10-04",
+    "consumption": 11.487,
+    "production": 4.483
+  },
+  {
+    "date": "2025-10-05",
+    "consumption": 9.686,
+    "production": 14.523
+  },
+  {
+    "date": "2025-10-06",
+    "consumption": 7.436,
+    "production": 19.554
+  },
+  {
+    "date": "2025-10-07",
+    "consumption": 7.733,
+    "production": 15.535
+  },
+  {
+    "date": "2025-10-08",
+    "consumption": 9.264,
+    "production": 12.905
+  },
+  {
+    "date": "2025-10-09",
+    "consumption": 6.947,
+    "production": 12.209
+  },
+  {
+    "date": "2025-10-10",
+    "consumption": 7.877,
+    "production": 13.913
+  },
+  {
+    "date": "2025-10-11",
+    "consumption": 15.525,
+    "production": 1.668
+  },
+  {
+    "date": "2025-10-12",
+    "consumption": 9.588,
+    "production": 4.645
+  },
+  {
+    "date": "2025-10-13",
+    "consumption": 16.245,
+    "production": 2.583
+  },
+  {
+    "date": "2025-10-14",
+    "consumption": 4.769,
+    "production": 9.014
+  },
+  {
+    "date": "2025-10-15",
+    "consumption": 1.699,
+    "production": 9.963
+  },
+  {
+    "date": "2025-10-16",
+    "consumption": 1.504,
+    "production": 9.662
+  },
+  {
+    "date": "2025-10-17",
+    "consumption": 2.101,
+    "production": 11.287
+  },
+  {
+    "date": "2025-10-18",
+    "consumption": 7.955,
+    "production": 14.453
+  },
+  {
+    "date": "2025-10-19",
+    "consumption": 15.029,
+    "production": 3.941
+  },
+  {
+    "date": "2025-10-20",
+    "consumption": 13.79,
+    "production": 1.485
+  },
+  {
+    "date": "2025-10-21",
+    "consumption": 10.381,
+    "production": 4.906
+  },
+  {
+    "date": "2025-10-22",
+    "consumption": 9.838,
+    "production": 5.391
+  },
+  {
+    "date": "2025-10-23",
+    "consumption": 14.727,
+    "production": 1.483
+  },
+  {
+    "date": "2025-10-24",
+    "consumption": 7.427,
+    "production": 5.947
+  },
+  {
+    "date": "2025-10-25",
+    "consumption": 11.496,
+    "production": 1.645
+  },
+  {
+    "date": "2025-10-26",
+    "consumption": 8.589,
+    "production": 11.376
+  },
+  {
+    "date": "2025-10-27",
+    "consumption": 10.544,
+    "production": 1.094
+  },
+  {
+    "date": "2025-10-28",
+    "consumption": 6.522,
+    "production": 12.576
+  },
+  {
+    "date": "2025-10-29",
+    "consumption": 15.853,
+    "production": 6.119
+  },
+  {
+    "date": "2025-10-30",
+    "consumption": 10.993,
+    "production": 13.155
+  },
+  {
+    "date": "2025-10-31",
+    "consumption": 7.198,
+    "production": 6.829
+  },
+  {
+    "date": "2025-11-01",
+    "consumption": 11.675,
+    "production": 2.705
+  },
+  {
+    "date": "2025-11-02",
+    "consumption": 14.234,
+    "production": 2.467
+  },
+  {
+    "date": "2025-11-03",
+    "consumption": 15.355,
+    "production": 4.969
+  },
+  {
+    "date": "2025-11-04",
+    "consumption": 10.721,
+    "production": 8.6
+  },
+  {
+    "date": "2025-11-05",
+    "consumption": 7.015,
+    "production": 7.764
+  },
+  {
+    "date": "2025-11-06",
+    "consumption": 13.032,
+    "production": 8.357
+  },
+  {
+    "date": "2025-11-07",
+    "consumption": 9.578,
+    "production": 7.216
+  },
+  {
+    "date": "2025-11-08",
+    "consumption": 11.24,
+    "production": 6.303
+  },
+  {
+    "date": "2025-11-09",
+    "consumption": 9.317,
+    "production": 8.89
+  },
+  {
+    "date": "2025-11-10",
+    "consumption": 17.466,
+    "production": 3.88
+  },
+  {
+    "date": "2025-11-11",
+    "consumption": 11.333,
+    "production": 4.776
+  },
+  {
+    "date": "2025-11-12",
+    "consumption": 11.443,
+    "production": 7.177
+  },
+  {
+    "date": "2025-11-13",
+    "consumption": 9.066,
+    "production": 5.861
+  },
+  {
+    "date": "2025-11-14",
+    "consumption": 10.15,
+    "production": 6.402
+  },
+  {
+    "date": "2025-11-15",
+    "consumption": 18.143,
+    "production": 1.379
+  },
+  {
+    "date": "2025-11-16",
+    "consumption": 10.858,
+    "production": 0.069
+  },
+  {
+    "date": "2025-11-17",
+    "consumption": 41.155,
+    "production": 0.058
+  },
+  {
+    "date": "2025-11-18",
+    "consumption": 32.879,
+    "production": 2.098
+  },
+  {
+    "date": "2025-11-19",
+    "consumption": 46.919,
+    "production": 0.509
+  },
+  {
+    "date": "2025-11-20",
+    "consumption": 35.102,
+    "production": 1.564
+  },
+  {
+    "date": "2025-11-21",
+    "consumption": 56.133,
+    "production": 0.0
+  },
+  {
+    "date": "2025-11-22",
+    "consumption": 71.492,
+    "production": 0.001
+  },
+  {
+    "date": "2025-11-23",
+    "consumption": 58.762,
+    "production": 3.755
+  },
+  {
+    "date": "2025-11-24",
+    "consumption": 73.099,
+    "production": 0.0
+  },
+  {
+    "date": "2025-11-25",
+    "consumption": 34.739,
+    "production": 1.123
+  },
+  {
+    "date": "2025-11-26",
+    "consumption": 28.261,
+    "production": 0.142
+  },
+  {
+    "date": "2025-11-27",
+    "consumption": 40.838,
+    "production": 0.073
+  },
+  {
+    "date": "2025-11-28",
+    "consumption": 45.137,
+    "production": 0.0
+  },
+  {
+    "date": "2025-11-29",
+    "consumption": 45.448,
+    "production": 0.578
+  },
+  {
+    "date": "2025-11-30",
+    "consumption": 33.441,
+    "production": 3.55
+  },
+  {
+    "date": "2025-12-01",
+    "consumption": 61.014,
+    "production": 0.0
+  },
+  {
+    "date": "2025-12-02",
+    "consumption": 43.589,
+    "production": 1.02
+  },
+  {
+    "date": "2025-12-03",
+    "consumption": 40.766,
+    "production": 0.023
+  },
+  {
+    "date": "2025-12-04",
+    "consumption": 39.639,
+    "production": 3.406
+  },
+  {
+    "date": "2025-12-05",
+    "consumption": 57.612,
+    "production": 1.36
+  },
+  {
+    "date": "2025-12-06",
+    "consumption": 54.972,
+    "production": 1.86
+  },
+  {
+    "date": "2025-12-07",
+    "consumption": 51.768,
+    "production": 0.0
+  },
+  {
+    "date": "2025-12-08",
+    "consumption": 11.332,
+    "production": 0.872
+  },
+  {
+    "date": "2025-12-09",
+    "consumption": 83.646,
+    "production": 0.003
+  },
+  {
+    "date": "2025-12-10",
+    "consumption": 14.862,
+    "production": 2.065
+  },
+  {
+    "date": "2025-12-11",
+    "consumption": 7.795,
+    "production": 6.375
+  },
+  {
+    "date": "2025-12-12",
+    "consumption": 35.125,
+    "production": 0.276
+  },
+  {
+    "date": "2025-12-13",
+    "consumption": 49.201,
+    "production": 0.0
+  },
+  {
+    "date": "2025-12-14",
+    "consumption": 42.35,
+    "production": 0.0
+  },
+  {
+    "date": "2025-12-15",
+    "consumption": 70.777,
+    "production": 0.0
+  },
+  {
+    "date": "2025-12-16",
+    "consumption": 57.837,
+    "production": 0.0
+  },
+  {
+    "date": "2025-12-17",
+    "consumption": 55.614,
+    "production": 0.036
+  },
+  {
+    "date": "2025-12-18",
+    "consumption": 45.603,
+    "production": 1.486
+  },
+  {
+    "date": "2025-12-19",
+    "consumption": 55.41,
+    "production": 0.0
+  },
+  {
+    "date": "2025-12-20",
+    "consumption": 75.306,
+    "production": 0.167
+  },
+  {
+    "date": "2025-12-21",
+    "consumption": 79.793,
+    "production": 0.384
+  },
+  {
+    "date": "2025-12-22",
+    "consumption": 41.163,
+    "production": 0.325
+  },
+  {
+    "date": "2025-12-23",
+    "consumption": 49.198,
+    "production": 0.002
+  },
+  {
+    "date": "2025-12-24",
+    "consumption": 73.785,
+    "production": 0.0
+  },
+  {
+    "date": "2025-12-25",
+    "consumption": 73.098,
+    "production": 0.0
+  },
+  {
+    "date": "2025-12-26",
+    "consumption": 61.184,
+    "production": 0.0
+  },
+  {
+    "date": "2025-12-27",
+    "consumption": 76.427,
+    "production": 0.0
+  },
+  {
+    "date": "2025-12-28",
+    "consumption": 63.787,
+    "production": 0.127
+  },
+  {
+    "date": "2025-12-29",
+    "consumption": 65.718,
+    "production": 0.0
+  },
+  {
+    "date": "2025-12-30",
+    "consumption": 60.248,
+    "production": 0.541
+  },
+  {
+    "date": "2025-12-31",
+    "consumption": 55.885,
+    "production": 0.477
+  },
+  {
+    "date": "2026-01-01",
+    "consumption": 67.183,
+    "production": 1.848
+  },
+  {
+    "date": "2026-01-02",
+    "consumption": 56.836,
+    "production": 1.995
+  },
+  {
+    "date": "2026-01-03",
+    "consumption": 72.633,
+    "production": 3.474
+  },
+  {
+    "date": "2026-01-04",
+    "consumption": 65.625,
+    "production": 5.354
+  },
+  {
+    "date": "2026-01-05",
+    "consumption": 83.983,
+    "production": 0.891
+  },
+  {
+    "date": "2026-01-06",
+    "consumption": 68.75,
+    "production": 2.72
+  },
+  {
+    "date": "2026-01-07",
+    "consumption": 74.496,
+    "production": 2.106
+  },
+  {
+    "date": "2026-01-08",
+    "consumption": 65.99,
+    "production": 0.073
+  },
+  {
+    "date": "2026-01-09",
+    "consumption": 59.227,
+    "production": 1.325
+  },
+  {
+    "date": "2026-01-10",
+    "consumption": 73.004,
+    "production": 0.0
+  },
+  {
+    "date": "2026-01-11",
+    "consumption": 56.095,
+    "production": 5.373
+  },
+  {
+    "date": "2026-01-12",
+    "consumption": 63.366,
+    "production": 1.512
+  },
+  {
+    "date": "2026-01-13",
+    "consumption": 47.063,
+    "production": 5.633
+  },
+  {
+    "date": "2026-01-14",
+    "consumption": 63.986,
+    "production": 1.359
+  },
+  {
+    "date": "2026-01-15",
+    "consumption": 42.967,
+    "production": 5.53
+  },
+  {
+    "date": "2026-01-16",
+    "consumption": 57.9,
+    "production": 3.335
+  },
+  {
+    "date": "2026-01-17",
+    "consumption": 76.753,
+    "production": 0.186
+  },
+  {
+    "date": "2026-01-18",
+    "consumption": 50.777,
+    "production": 6.082
+  },
+  {
+    "date": "2026-01-19",
+    "consumption": 65.511,
+    "production": 0.0
+  },
+  {
+    "date": "2026-01-20",
+    "consumption": 39.74,
+    "production": 0.725
+  },
+  {
+    "date": "2026-01-21",
+    "consumption": 50.86,
+    "production": 4.121
+  },
+  {
+    "date": "2026-01-22",
+    "consumption": 64.45,
+    "production": 0.466
+  },
+  {
+    "date": "2026-01-23",
+    "consumption": 57.253,
+    "production": 2.489
+  },
+  {
+    "date": "2026-01-24",
+    "consumption": 84.631,
+    "production": 0.0
+  },
+  {
+    "date": "2026-01-25",
+    "consumption": 43.303,
+    "production": 5.881
+  },
+  {
+    "date": "2026-01-26",
+    "consumption": 57.305,
+    "production": 5.017
+  },
+  {
+    "date": "2026-01-27",
+    "consumption": 65.223,
+    "production": 0.805
+  },
+  {
+    "date": "2026-01-28",
+    "consumption": 63.094,
+    "production": 0.0
+  },
+  {
+    "date": "2026-01-29",
+    "consumption": 39.041,
+    "production": 2.843
+  },
+  {
+    "date": "2026-01-30",
+    "consumption": 59.359,
+    "production": 0.252
+  },
+  {
+    "date": "2026-01-31",
+    "consumption": 56.359,
+    "production": 1.659
+  },
+  {
+    "date": "2026-02-01",
+    "consumption": 49.233,
+    "production": 6.765
+  },
+  {
+    "date": "2026-02-02",
+    "consumption": 46.416,
+    "production": 4.779
+  },
+  {
+    "date": "2026-02-03",
+    "consumption": 43.82,
+    "production": 4.772
+  },
+  {
+    "date": "2026-02-04",
+    "consumption": 44.019,
+    "production": 2.279
+  },
+  {
+    "date": "2026-02-05",
+    "consumption": 46.942,
+    "production": 7.502
+  },
+  {
+    "date": "2026-02-06",
+    "consumption": 47.199,
+    "production": 1.55
+  },
+  {
+    "date": "2026-02-07",
+    "consumption": 53.734,
+    "production": 6.013
+  },
+  {
+    "date": "2026-02-08",
+    "consumption": 43.324,
+    "production": 7.76
+  },
+  {
+    "date": "2026-02-09",
+    "consumption": 57.323,
+    "production": 5.193
+  },
+  {
+    "date": "2026-02-10",
+    "consumption": 39.664,
+    "production": 2.154
+  },
+  {
+    "date": "2026-02-11",
+    "consumption": 76.675,
+    "production": 0.0
+  },
+  {
+    "date": "2026-02-12",
+    "consumption": 11.471,
+    "production": 2.059
+  },
+  {
+    "date": "2026-02-13",
+    "consumption": 36.962,
+    "production": 9.936
+  },
+  {
+    "date": "2026-02-14",
+    "consumption": 45.038,
+    "production": 1.392
+  },
+  {
+    "date": "2026-02-15",
+    "consumption": 40.348,
+    "production": 2.74
+  },
+  {
+    "date": "2026-02-16",
+    "consumption": 59.607,
+    "production": 0.0
+  },
+  {
+    "date": "2026-02-17",
+    "consumption": 42.136,
+    "production": 0.188
+  },
+  {
+    "date": "2026-02-18",
+    "consumption": 73.541,
+    "production": 2.864
+  },
+  {
+    "date": "2026-02-19",
+    "consumption": 41.588,
+    "production": 0.034
+  },
+  {
+    "date": "2026-02-20",
+    "consumption": 40.597,
+    "production": 5.599
+  },
+  {
+    "date": "2026-02-21",
+    "consumption": 54.158,
+    "production": 2.256
+  },
+  {
+    "date": "2026-02-22",
+    "consumption": 39.887,
+    "production": 11.644
+  },
+  {
+    "date": "2026-02-23",
+    "consumption": 26.648,
+    "production": 6.093
+  },
+  {
+    "date": "2026-02-24",
+    "consumption": 8.902,
+    "production": 16.636
+  },
+  {
+    "date": "2026-02-25",
+    "consumption": 8.114,
+    "production": 16.556
+  },
+  {
+    "date": "2026-02-26",
+    "consumption": 30.524,
+    "production": 12.314
+  },
+  {
+    "date": "2026-02-27",
+    "consumption": 7.637,
+    "production": 17.219
+  },
+  {
+    "date": "2026-02-28",
+    "consumption": 36.635,
+    "production": 0.028
+  }
+]
